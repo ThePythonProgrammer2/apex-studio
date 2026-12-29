@@ -2,7 +2,7 @@
 
 A fast, zero-dependency, single-file HTML5 infinite digital whiteboard built for brainstorming, system design, diagramming, and presentations. **100% free, offline-capable, and privacy-first**—your boards never leave your browser.
 
-🔗 **[Launch Live Whiteboard](https://github.io)**
+🔗 **[Launch Live Whiteboard](https://thepythonprogrammer2.github.io/apex-studio/)**
 
 ## ✨ Key Features
 - **Infinite 60fps Vector Canvas:** Smooth panning (`Space + Drag`), cursor-centered zooming (`Ctrl + Wheel`), interactive radar minimap, and Dot, Line, Isometric, or Blank grids.
